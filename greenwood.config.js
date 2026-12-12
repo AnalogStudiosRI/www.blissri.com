@@ -3,6 +3,7 @@ import { greenwoodPluginMarkdown } from '@greenwood/plugin-markdown';
 
 export default {
   prerender: true,
+  staticExport: true,
   plugins: [
     greenwoodPluginMarkdown({
       plugins: [
